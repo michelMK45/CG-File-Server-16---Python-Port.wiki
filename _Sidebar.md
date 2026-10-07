@@ -1,0 +1,68 @@
+**Start here**
+
+- [Home](Home)
+- [Quick guide](Quick-Guide)
+- [Getting started](Getting-Started)
+- [Antivirus / Defender warnings](Antivirus)
+- [Expected FIFA folder layout](FIFA-Folder-Layout)
+- [Feature index](Feature-Index)
+- [Features overview](Features-Overview)
+
+**Stadiums**
+
+- [Stadium folders & archives](Stadium-Loading)
+- [Stadium preview images](Stadium-Previews)
+- [Goalpost models & textures](Goalposts)
+- [Manual picker & multi-stadium](Manual-Stadium-Picker)
+- [Stadium net values](Stadium-Net-Values)
+- [Custom stadium name](Stadium-Display-Name)
+
+**Cameras**
+
+- [Camera packages](Camera-Packages)
+- [Gameplay camera files](Gameplay-Cameras)
+- [Entrance camera packs](Entrance-Camera-Packs)
+
+**Scoreboards, logos & movies**
+
+- [Scoreboards](Scoreboards)
+- [TV logos](TV-Logos)
+- [Movies](Movies)
+- [Derby assignments](Derby-Assignments)
+
+**Chants & entrance**
+
+- [Chants audio files](Chants-Audio)
+- [MP3 compatibility (Fix Chant Audio)](MP3-Compatibility)
+- [Random goal songs & anthems](Random-Goal-Songs)
+- [Team Entrance](Team-Entrance)
+- [Tournament / round entrance](Tournament-Round-Entrance)
+
+**Kits**
+
+- [Kit Mixer packages](Kit-Mixer)
+- [Kit Sets & hotkeys](Kit-Sets)
+
+**Ball, referee, wipe & adboard**
+
+- [Ball](Ball)
+- [Referee](Referee)
+- [Wipe](Wipe)
+- [Adboard](Adboard)
+- [Shared rules (ids, backups)](Match-Asset-Packs)
+
+**Tools & gameplay**
+
+- [Dashboard modules](Dashboard-Modules)
+- [Assets Extractor](Assets-Extractor)
+- [Settings export & import](Settings-Export-Import)
+- [Gamepads bridge](Gamepads)
+- [Custom substitutions](Substitutions)
+- [Discord: own Client ID](Discord)
+
+**Project**
+
+- [Contributing](Contributing)
+- [For developers](Developers)
+
+[Repository](https://github.com/michelMK45/CG-File-Server-16---Python-Port) · [Releases](https://github.com/michelMK45/CG-File-Server-16---Python-Port/releases)
