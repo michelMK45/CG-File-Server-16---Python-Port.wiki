@@ -1,7 +1,6 @@
 ## Team Entrance
 
-Plays the home team's `Entrance.mp3` during FIFA's pre-kickoff 3D player walkout, using its own
-independent audio player so it never fights with the regular chants loop. The sequence:
+Plays the home team's `Entrance.mp3` during FIFA's pre-kickoff 3D player walkout. The sequence:
 
 1. FIFA enters its competition `TV/bumper` intro — the entrance track is armed but not played yet
    (playing over FIFA's own bumper audio would overlap).

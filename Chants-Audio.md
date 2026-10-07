@@ -16,7 +16,7 @@ FSW/Chants/<folder>/Entrance.mp3      (+ Entrance2.mp3, Entrance3.mp3 ... option
   it in a typical match.
 - `ClubSong.mp3` is the goal celebration anthem, held for at least 12s (or the track's own
   length if longer) before crowd chants resume.
-- `Entrance.mp3` (optional) plays for the **home** team only, timed to FIFA's pre-kickoff 3D
+- `Entrance.mp3` plays for the **home** team only, timed to FIFA's pre-kickoff 3D
   player walkout — see [Team Entrance](Team-Entrance#team-entrance) for the full trigger/fade-out
   behavior. Only used when the `TeamEntrance` module is enabled.
 - Both can have numbered variants next to them, picked at random — see

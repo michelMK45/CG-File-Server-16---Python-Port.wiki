@@ -28,7 +28,8 @@ GoalpostGBD/
 Optional files supported by the runtime:
 
 - `NoSeats.rx3` for crowd-chair replacement.
-- `StadiumMovie.vp8` and `StadiumBumper.big` for stadium-specific movies.
+- `EntranceScene/bcstadiumcams_176.dat` and `EntranceScene/bcstadiumcams_261.dat` for the stadium's entrance/exterior camera. See [Entrance Camera Packs](Entrance-Camera-Packs#entrance-camera-packs).
+- `StadiumMovie.vp8` and `StadiumBumper.big` for stadium-specific movies. **Both files must be present**. A Movie pack assigned to the match (round, tournament, derby or home team) takes priority over the stadium's movie. See [Movies](Movies).
 - `GameplayCamGBD/bcgameplay_176.dat` and `GameplayCamGBD/bcgameplay_261.dat` for per-stadium gameplay camera overrides.
 - `GoalpostGBD/` for per-stadium goal model files. Contents are copied to the game's goal-net directory on load and removed automatically when the next stadium (without goalposts) is applied.
 

@@ -25,3 +25,5 @@ When a custom stadium loads, the camera for the active slot is chosen in this or
 3. Neither: the slot's file in `data/bcdata/camera/` is deleted so the previous stadium's camera never carries over.
 
 On a match with no stadium assignment (vanilla stadium) or an excluded competition, both `bcstadiumcams_*` files are removed. The gameplay camera (`bcgameplay_*`) is not affected by these packs — it stays per-stadium via `GameplayCamGBD/`. The F12 overlay's stadium wizard does not offer this pick yet; assigning a stadium from F12 keeps whatever entrance camera was already set for it.
+
+<img src="images/aerial-camera-preview.png" alt="aerial-camera-preview" width="49%"> <img src="images/classic-camera-preview.png" alt="classic-camera-preview" width="49%">
