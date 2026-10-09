@@ -7,3 +7,5 @@ The **Substitutions** control on the Matchup Live card lets you raise FIFA 16's 
 3. Check **"Auto-apply every match"** to have this re-armed automatically at the start of every match instead of pressing Confirm each time.
 
 Status messages (`Waiting for match…`, `Armed…`, `Unrecognized FIFA build…`, etc.) report progress in real time. Safety checks run before anything is written to FIFA's memory, and the feature aborts without making changes if it can't verify it's safe to proceed.
+
+<img src="images/custom-sub.png" alt="custom-sub" width="100%">

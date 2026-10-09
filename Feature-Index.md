@@ -21,7 +21,7 @@ New here? Start with [Getting Started](Getting-Started#getting-started) to insta
 | Scoreboard / TV Logo / Movie | Movie packs (intro movie / competition bumper) | `MoviesGBD` folder layout, assignment, and video preview | [Movie packs](Movies) |
 | Scoreboard / TV Logo / Movie | A scoreboard, TV logo or movie for one specific fixture | Derby keys (`<home id>vs<away id>`), where to assign them, and their place in the priority order | [Derby Assignments](Derby-Assignments#derby-assignments) |
 | Camera | Camera mod packages (Anth's AIO Camera Mod) | Required folder layout and how applying a preset works | [Camera Packages](Camera-Packages#camera-packages) |
-| Kits | Building custom kit packs for Kit Mixer | `FSW/Kits` folder structure | [Kit Mixer — `FSW/Kits` Package Structure](Kit-Mixer#kit-mixer--fswkits-package-structure) |
+| Kits | Building custom kit packs for Kit Mixer | `FSW/Kits` folder structure | [Kit Mixer: Advanced tab, package structure](Kit-Mixer#package-structure-fswkits) |
 | Kits | Ready-made kit sets + F7–F11 in-game hotkeys | Kit Sets folder layout and hotkey behavior | [Kit Sets](Kit-Sets#kit-sets) |
 | Chants & Audio | Team/goal chants and the pre-kickoff entrance anthem | `FSW/Chants` layout, volumes, and the Team Entrance sequence | [Chants Audio Files](Chants-Audio#chants-audio-files) · [Team Entrance](Team-Entrance#team-entrance) |
 | Chants & Audio | Several goal songs or entrance anthems per team, picked at random | Numbered `ClubSong2.mp3` / `Entrance2.mp3` variants and which file names count | [Random Goal Songs & Entrance Anthems](Random-Goal-Songs#random-goal-songs--entrance-anthems) |

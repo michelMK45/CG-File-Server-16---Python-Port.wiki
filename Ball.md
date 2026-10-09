@@ -11,7 +11,6 @@ FSW/balls/<folder>/*.rx3          -> data/sceneassets/ball
 - `specificball_0_<id>_0.rx3` + `specificball_0_<id>_0_textures.rx3`
 - `_4` instead of the last `_0` is the final-match ball.
 - A leading team id (`specificball_<team>_<id>_0`) limits it to that home team.
-- `.png` previews, `desktop.ini` and `Thumbs.db` are never installed.
 
 Put the `.rx3` files straight into the pack folder using the game's own file names. The simplest pack uses **one id** for all its files — it works for whichever round you assign it to; the id is renamed on install when it differs from the match's.
 

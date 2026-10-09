@@ -9,4 +9,4 @@ The **Gamepads** tab lets you use controllers FIFA 16 doesn't handle well (gener
 
 The bridge runs with the app itself (not gated on FIFA running) and its config lives in `runtime/settings.json` (`gamepad_bridge`), not `settings.ini`. Requires the `vgamepad` and `pygame` Python packages; without them the tab just shows a "missing dependency" notice. ViGEmBus and HidHide are credited in the About dialog.
 
-⚠ Hide-from-FIFA has not yet been confirmed against a live FIFA session on every setup — if FIFA still reacts to the raw pad, check `runtime/server16.log` for `HidHide:` lines.
+<img src="images/gamepads.png" alt="gamepads" width="100%">

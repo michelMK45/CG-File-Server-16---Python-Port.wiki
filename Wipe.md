@@ -10,7 +10,6 @@ FSW/wipe/<folder>/*.rx3           -> data/sceneassets/wipe3d
 
 - `specificwipe_0_<id>_0.rx3` (+ `_textures.rx3`)
 - A file named like one the game already ships (e.g. `specificwipe_0_996_0.rx3`) replaces it; the original is backed up to `FSW/.wipe_backup/`.
-- `.png` previews, `desktop.ini` and `Thumbs.db` are never installed.
 
 Put the `.rx3` files straight into the pack folder using the game's own file names. The simplest pack uses **one id** for all its files — it works for whichever round you assign it to; the id is renamed on install when it differs from the match's.
 

@@ -40,7 +40,7 @@ New here? Start with the [Quick guide](Quick-Guide) and [Getting started](Gettin
 - **Cameras:** [Camera packages](Camera-Packages) · [Gameplay camera files](Gameplay-Cameras) · [Entrance camera packs](Entrance-Camera-Packs)
 - **Scoreboards, logos & movies:** [Scoreboards](Scoreboards) · [TV logos](TV-Logos) · [Movies](Movies) · [Derby assignments](Derby-Assignments)
 - **Chants & entrance:** [Chants audio files](Chants-Audio) · [MP3 compatibility (Fix Chant Audio)](MP3-Compatibility) · [Random goal songs & anthems](Random-Goal-Songs) · [Team Entrance](Team-Entrance) · [Tournament / round entrance](Tournament-Round-Entrance)
-- **Kits:** [Kit Mixer packages](Kit-Mixer) · [Kit Sets & hotkeys](Kit-Sets)
+- **Kits:** [Overview](Kits) · [Simple: Kit Sets & hotkeys](Kit-Sets) · [Advanced: Kit Mixer packages](Kit-Mixer)
 - **Ball, referee, wipe & adboard:** [Ball](Ball) · [Referee](Referee) · [Wipe](Wipe) · [Adboard](Adboard) · [Shared rules (ids, backups)](Match-Asset-Packs)
 - **Tools & gameplay:** [Dashboard modules](Dashboard-Modules) · [Assets Extractor](Assets-Extractor) · [Settings export & import](Settings-Export-Import) · [Gamepads bridge](Gamepads) · [Custom substitutions](Substitutions) · [Discord: own Client ID](Discord)
 - **Project:** [Contributing](Contributing) · [For developers](Developers)

@@ -12,7 +12,6 @@ FSW/referee/<folder>/*.rx3        -> data/sceneassets/kit
 - `_105_` instead of `_5_` is the female-referee kit.
 - `specifickit_600x_5_<id>_<home>_<away>.rx3` is a per-fixture kit.
 - Referee shares `data/sceneassets/kit` with team kits; those are left alone.
-- `.png` previews, `desktop.ini` and `Thumbs.db` are never installed.
 
 Put the `.rx3` files straight into the pack folder using the game's own file names. The simplest pack uses **one id** for all its files — it works for whichever round you assign it to; the id is renamed on install when it differs from the match's.
 

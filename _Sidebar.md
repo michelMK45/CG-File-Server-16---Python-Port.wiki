@@ -40,8 +40,9 @@
 
 **Kits**
 
-- [Kit Mixer packages](Kit-Mixer)
-- [Kit Sets & hotkeys](Kit-Sets)
+- [Kits overview](Kits)
+- [Kits: Simple (Kit Sets & hotkeys)](Kit-Sets)
+- [Kits: Advanced (Kit Mixer packages)](Kit-Mixer)
 
 **Ball, referee, wipe & adboard**
 
