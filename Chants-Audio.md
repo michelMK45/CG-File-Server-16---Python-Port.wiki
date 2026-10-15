@@ -26,3 +26,9 @@ Each `chantsid` entry is a CSV: `folder, vol_draw, vol_winning, vol_losing1, vol
 vol_complaint, vol_goal, silence_probability, silence_max_seconds, away_chant_probability,
 entrance_volume, entrance_delay_seconds`. The last two fields are optional — omitting them (the
 older 10-field format) falls back to entrance volume `0.16` and delay `7.0`s.
+
+Video tutorial:
+
+<a href="https://youtu.be/7IsPsG7s-bw">
+  <img src="https://img.youtube.com/vi/7IsPsG7s-bw/maxresdefault.jpg" alt="Chants Audio video (click to watch on YouTube)" width="100%">
+</a>
