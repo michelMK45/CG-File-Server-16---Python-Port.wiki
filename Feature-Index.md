@@ -6,6 +6,7 @@ New here? Start with [Getting Started](Getting-Started#getting-started) to insta
 |---|---|---|---|
 | Start here | New to the app / fastest path to a working setup | A short, ordered checklist covering install → assign → play | [Quick Guide](Quick-Guide#quick-guide) |
 | Start here | First install / pointing the app at FIFA 16 | Getting the app running for the first time | [Getting Started](Getting-Started#getting-started) |
+| Start here | Coming from the original CGFS16 (`Server16.exe`) | Keeping your existing folders and `settings.ini` assignments when switching to the Python port | [Migrating From The Original CGFS16](Migrating-from-CGFS16#migrating-from-the-original-cgfs16) |
 | Start here | Antivirus flags the app or breaks FIFA | Understanding and fixing the false-positive detection | [Antivirus / Windows Defender Warnings](Antivirus#antivirus--windows-defender-warnings) |
 | Overlay | The in-game F12 overlay menu | Opening/closing it, navigation, mouse support, known limitations | [In-Game Interactive Overlay](Features-Overview#in-game-interactive-overlay) |
 | Stadium | Loading stadium packs (folders/`.zip`/`.rar`) | Expected stadium folder contents and archive support | [Stadium Folder And Archive Loading](Stadium-Loading#stadium-folder-and-archive-loading) |

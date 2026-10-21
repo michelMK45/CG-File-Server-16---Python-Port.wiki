@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Quick guide](Quick-Guide)
 - [Getting started](Getting-Started)
+- [Migrating from CGFS16](Migrating-from-CGFS16)
 - [Antivirus / Defender warnings](Antivirus)
 - [Expected FIFA folder layout](FIFA-Folder-Layout)
 - [Feature index](Feature-Index)

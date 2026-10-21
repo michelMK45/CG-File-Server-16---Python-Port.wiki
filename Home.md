@@ -34,7 +34,7 @@ In-game overlay:
 
 ## Where to go
 
-New here? Start with the [Quick guide](Quick-Guide) and [Getting started](Getting-Started); the [Feature index](Feature-Index) lists every setup guide.
+New here? Start with the [Quick guide](Quick-Guide) and [Getting started](Getting-Started); the [Feature index](Feature-Index) lists every setup guide. Coming from the original CGFS16? See [Migrating from CGFS16](Migrating-from-CGFS16).
 
 - **Stadiums:** [Stadium folders & archives](Stadium-Loading) · [Stadium preview images](Stadium-Previews) · [Goalpost models & textures](Goalposts) · [Manual picker & multi-stadium](Manual-Stadium-Picker) · [Stadium net values](Stadium-Net-Values) · [Custom stadium name](Stadium-Display-Name)
 - **Cameras:** [Camera packages](Camera-Packages) · [Gameplay camera files](Gameplay-Cameras) · [Entrance camera packs](Entrance-Camera-Packs)
