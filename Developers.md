@@ -21,7 +21,9 @@ Everything below is about building and working on the codebase itself — not ne
 - `server16_py/match_asset_ids.py`: works out the id the game asks for in a Ball/Referee/Wipe/Adboard pack and plans the rename-on-install.
 - `server16_py/chants_runtime.py`: chants and audio playback runtime, including the random pick among numbered `ClubSong`/`Entrance` variants.
 - `server16_py/camera_runtime.py`: Anth camera package discovery, preview, and application.
-- `server16_py/kit_mixer.py`: Kit Mixer runtime — mixes jersey/shorts textures, kit numbers, kit UI thumbnails, and jersey name color (Advanced tab), plus Kit Sets/`[kitgk]` linked-goalkeeper support (Simple tab), with a per-kit-type restore manager.
+- `server16_py/kit_mixer.py`: Kit Mixer runtime — mixes jersey/shorts textures, kit numbers, kit UI thumbnails, and jersey name color (Custom Advanced), plus Kit Sets/`[kitgk]` linked-goalkeeper support (Custom Simple), with a per-kit-type restore manager.
+- `server16_py/kit_classic.py` / `kit_classic_tab.py` / `kit_classic_editor.py` / `kit_classic_art.py`: Kits > Team — per-team shirt/shorts/socks combinations written as a block in `team_<id>.lua` (Revolution Mod V1.3.5 `swapTeamKit` part codes), the Tk-free `TeamKitSide` model used by the F12 Team Kits editor, and the kit drawings (`runtime/kit_art_cache`). Still named "classic" in the code.
+- `server16_py/input_bindings.py`: Settings > Controls — keyboard and gamepad bindings, with press and hold (0.6 s) actions.
 - `server16_py/gamepad_bridge_runtime.py` / `server16_py/hidhide_runtime.py` / `server16_py/win_elevation.py`: Gamepads tab — physical-to-virtual Xbox 360 bridging (ViGEmBus), optional HidHide cloaking of the physical pad from FIFA, and shared UAC-elevation helpers.
 - `server16_py/gamepad_test_dialog.py`: live raw-vs-translated controller test panel.
 - `server16_py/xinput_players.py`: tells which XInput player each real or virtual pad is, for the Gamepads tab's Xbox Controllers card.

@@ -8,7 +8,7 @@ The app attaches to FIFA 16's memory to read the current match context — home 
 
 A fullscreen overlay renders directly on top of FIFA 16 — even in exclusive fullscreen — so you can assign assets without ever leaving the game. As of v1.6.0 the menu is rendered by **RmlUi** instead of the old hand-rolled D3D11 renderer:
 
-- Open with **F12**, or hold **Start / Menu** on a gamepad for 0.6 seconds; press F12 again (or use the controller) to close it.
+- Open with **F12**, or hold **Start / Menu** on a gamepad for 0.6 seconds; press F12 again (or use the controller) to close it. Holding **F12** or gamepad **Select** for 0.6 seconds opens it straight on Kits > Team Kits. All these shortcuts can be rebound in **Settings > Controls** — see [Custom Controls](Controls).
 - Fully navigable with keyboard, controller, **or mouse** — click tabs, rows, and the scrollbar directly, with a tab indicator that glides smoothly between selections.
 - The panel can be **dragged and resized** like a real window, and remembers its position/size across close/reopen.
 - Live preview images/video for stadiums, scoreboards, TV logos, and movies, shown inline as you browse.
@@ -16,7 +16,7 @@ A fullscreen overlay renders directly on top of FIFA 16 — even in exclusive fu
 - A **country filter panel** on the Stadiums tab (gamepad Y, or a mouse "Filter" button) with multi-select by country code and an A-Z/Z-A sort toggle.
 - A manual **in-game stadium picker** when random stadium selection is turned off — see [Manual Stadium Picker & Multi-Stadium Assignments](Manual-Stadium-Picker#manual-stadium-picker--multi-stadium-assignments).
 - The Stadiums tab's assign wizard also covers **Goalpost Model** and **Goalpost Texture** (after Police/Pitch/Net), with previews — see [Goalpost Model & Texture Packs](Goalposts#goalpost-model--texture-packs).
-- A **Kits** tab to cycle Kit Sets in-game with F7–F11 — see [Kit Sets](Kit-Sets#kit-sets).
+- A **Kits** tab with two modes: **Team Kits**, a PES-style home/away editor for each team's kit combinations — see [Team Kits](Kit-Team#in-game-f12-team-kits-editor) — and **Custom Kits**, to pick Kit Sets. Kit Sets and Team combinations can also be cycled with F7–F11 without opening the menu — see [Kit Sets](Kit-Sets#kit-sets).
 - Shows the active assignment mode (Round, Tournament, Derby, Home Team, or Default) for each asset type.
 - The Scoreboards, TV Logos and Movies tabs offer a **Derby** scope next to Home Team / Round / Tournament, to assign a pack to the fixture being played — see [Derby Assignments](Derby-Assignments#derby-assignments).
 - Can be disabled entirely from the settings panel if you only want the desktop window; an overlay performance mode is also available for lower-end setups, which skips thumbnail/preview rendering in the overlay.
@@ -42,10 +42,11 @@ Supports Anth's FIFA 16 AIO Camera Mod Package out of the box. Presets are auto-
 
 ### Kit Mixer
 
-Build a custom kit per team and kit type (home / away / keeper / third) without hand-editing `.rx3` files. Two tabs cover two different workflows:
+Build a custom kit per team and kit type (home / away / keeper / third) without hand-editing `.rx3` files. Three subtabs cover three different workflows (see the [Kits overview](Kits)):
 
-- **Advanced** — mix a jersey texture from one kit source with the shorts/socks from a different source, applied live; swap kit numbers and the kit-selection UI thumbnail independently of the jersey texture; pick a jersey name text color, including ready-made swatches parsed from any Lua bundled with the kit source; selectively restore exactly what you changed — texture, numbers, thumbnail, or name color — for one team + kit type, without touching the rest.
-- **Simple (Kit Sets)** — pick a ready-made kit set (jersey + numbers + thumbnail together) and apply it in one action, with an optional linked goalkeeper kit per tournament; cycle through kit sets in-game with **F7–F11** without opening the menu at all. See [Kit Sets](Kit-Sets#kit-sets).
+- **Team** — mix shirt, shorts and socks from the team's own kits, in several named combinations per team, with a Home/Away choice and a forced goalkeeper per side. No `.rx3` is touched; it needs the Revolution Mod V1.3.5 Lua. Also editable in-game from the F12 overlay. See [Team Kits](Kit-Team#team-kits).
+- **Custom Advanced** — mix a jersey texture from one kit source with the shorts/socks from a different source, applied live; swap kit numbers and the kit-selection UI thumbnail independently of the jersey texture; pick a jersey name text color, including ready-made swatches parsed from any Lua bundled with the kit source; selectively restore exactly what you changed — texture, numbers, thumbnail, or name color — for one team + kit type, without touching the rest.
+- **Custom Simple (Kit Sets)** — pick a ready-made kit set (jersey + numbers + thumbnail together) and apply it in one action, with an optional linked goalkeeper kit per tournament; cycle through kit sets in-game with **F7–F11** without opening the menu at all. See [Kit Sets](Kit-Sets#kit-sets).
 - Kit-selection UI thumbnails can now be baked directly from a loose `.png`/`.jpg` image instead of needing a hand-prepared `.dds` file.
 - Browsable **Team Picker** dialogs with crest previews and search replace plain dropdowns in the "Pick Team" flow.
 

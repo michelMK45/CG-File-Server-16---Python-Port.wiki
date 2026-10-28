@@ -42,8 +42,9 @@
 **Kits**
 
 - [Kits overview](Kits)
-- [Kits: Simple (Kit Sets & hotkeys)](Kit-Sets)
-- [Kits: Advanced (Kit Mixer packages)](Kit-Mixer)
+- [Kits: Team (Team Kits)](Kit-Team)
+- [Kits: Custom Simple (Kit Sets & hotkeys)](Kit-Sets)
+- [Kits: Custom Advanced (Kit Mixer packages)](Kit-Mixer)
 
 **Ball, referee, wipe & adboard**
 
@@ -58,6 +59,7 @@
 - [Dashboard modules](Dashboard-Modules)
 - [Assets Extractor](Assets-Extractor)
 - [Settings export & import](Settings-Export-Import)
+- [Custom controls (key bindings)](Controls)
 - [Gamepads bridge](Gamepads)
 - [Custom substitutions](Substitutions)
 - [Discord: own Client ID](Discord)

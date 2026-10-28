@@ -1,8 +1,8 @@
-## Kit Mixer: Advanced tab
+## Kit Mixer: Custom Advanced
 
-The **Advanced** tab of Kit Mixer lets you mix each piece of a kit by hand (jersey, numbers, name color) instead of applying a whole ready-made set. It builds on the per-team kit source described below.
+The **Custom Advanced** subtab of **Kits** (called **Advanced** before v1.7.0) lets you mix each piece of a kit by hand (jersey, numbers, name color) instead of applying a whole ready-made set. It builds on the per-team kit source described below. A **Result** column draws the kit you are building: the shirt from the Jersey source, the shorts and socks from the Shorts source. Click it to open a larger view.
 
-> Just want to apply a downloaded kit pack in one click? Use the **Simple** tab instead, see [Kit Sets & hotkeys](Kit-Sets). For a quick comparison of both tabs, see the [Kits overview](Kits).
+> Just want to apply a downloaded kit pack in one click? Use **Custom Simple** instead, see [Kit Sets & hotkeys](Kit-Sets). Want to combine a team's own kits (home shirt with away shorts, for example)? Use [Team Kits](Kit-Team). For a comparison of the three subtabs, see the [Kits overview](Kits).
 
 ### Package structure (`FSW/Kits`)
 
@@ -28,6 +28,7 @@ Notes:
 
 ### See also
 
-- [Kits overview](Kits): Simple vs. Advanced at a glance
-- [Kit Sets & hotkeys](Kit-Sets): the **Simple** tab, `packs/` layout and the in-game F7–F11 hotkeys
+- [Kits overview](Kits): Team vs. Custom Simple vs. Custom Advanced at a glance
+- [Team Kits](Kit-Team): the **Team** subtab and the F12 Team Kits editor
+- [Kit Sets & hotkeys](Kit-Sets): the **Custom Simple** subtab, `packs/` layout and the in-game F7–F11 hotkeys
 - [Assets Extractor](Assets-Extractor): populate template kit textures for every team

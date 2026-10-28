@@ -1,6 +1,6 @@
 ## Kit Sets
 
-The Kit Mixer **Simple** tab lets you apply a ready-made kit set — jersey, numbers, and UI thumbnail together — in one action, instead of mixing each piece by hand in **Advanced**. Kit sets live under a `packs` subfolder of the same per-team kit source used above:
+The **Custom Simple** subtab of **Kits** (called **Simple** before v1.7.0) lets you apply a ready-made kit set — jersey, numbers, and UI thumbnail together — in one action, instead of mixing each piece by hand in **Custom Advanced**. To combine a team's own kits instead (home shirt with away shorts, for example), see [Team Kits](Kit-Team). Kit sets live under a `packs` subfolder of the same per-team kit source used above:
 
 ```text
 FSW/Kits/<name>/packs/<pack_name>/
@@ -47,12 +47,16 @@ FSW/Kits/Germany/packs/Germany Kits Pack 2024-2025/
 
 Each immediate subfolder of `packs/` is offered as one selectable kit set. An **"Auto link"** checkbox (checked by default) automatically pairs a keeper kit set that shares the exact same pack folder name as the selected outfield kit set — most users never need to touch anything else. Uncheck it to pick a keeper kit manually from the dropdown instead (or "-- none --" for no keeper kit at all); this choice is remembered per kit set (`settings.ini [kitgkauto]`/`[kitgk]`).
 
-In-game, the overlay's **Kits** tab walks scope → kit type → kit set the same way the Stadiums tab does, and these hotkeys cycle kit sets without opening the menu at all, shown as a stacked prev/current/next carousel:
+The selected kit set is drawn next to its UI thumbnail. Click the drawing to open a larger view.
+
+In-game, the overlay's **Kits** tab first asks **Team Kits** or **Custom Kits** (since v1.7.0). **Custom Kits** walks side → kit type → kit set the same way the Stadiums tab does; **Team Kits** opens the [Team Kits editor](Kit-Team#in-game-f12-team-kits-editor). These hotkeys cycle kit sets without opening the menu at all, shown as a stacked prev/current/next carousel:
 
 - **F7 / F8** — home team previous / next kit set
 - **F9 / F10** — away team previous / next kit set
-- **F11** — cycle kit type (home / away / keeper / third)
+- **F11** — cycle kit type (home / away / keeper / third / **Team combination**)
+
+In the **Team combination** step, F7–F10 step each side's [Team Kits combinations](Kit-Team#in-game-f11-team-combination-mode) instead of kit sets. All these keys can be rebound in **Settings > Controls**, see [Custom Controls](Controls).
 
 <img src="images/kit-mixer-simple.png" alt="kit-mixer-simple" width="100%"> <img src="images/kit-mixer-simple-overlay.png" alt="kit-mixer-simple-overlay" width="49%"> <img src="images/kit-mixer-simple-switcher.png" alt="kit-mixer-simple-switcher" width="49%">
 
-⚠ **Known limitation — kit numbers / name color on a vanilla install:** the per-team kit number override and the jersey name color patch only take effect in-game through `assignKitDetails(...)`/`GetRMNumberSet(...)`, which live in `player.lua`. That file is only installed if you are using **"Rev Mod"** (included in FIP, for example), wheras on a plain vanilla install kit-number and name-color changes are silently ignored in-game, even though Kit Mixer itself reports them as applied.
+⚠ **Known limitation — kit numbers / name color on a vanilla install:** the per-team kit number override and the jersey name color patch only take effect in-game through `assignKitDetails(...)`/`GetRMNumberSet(...)`, which live in `player.lua`. That file is only installed if you are using **"Rev Mod"** (included in FIP, for example), whereas on a plain vanilla install kit-number and name-color changes are silently ignored in-game, even though Kit Mixer itself reports them as applied.
