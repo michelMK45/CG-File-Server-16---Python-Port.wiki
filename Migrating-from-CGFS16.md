@@ -25,7 +25,7 @@ If your were using the original CGFS16 (`Server16.exe`, installed with `CGFS16 S
    - Also uncheck `FSW/Nav` if you replaced the default movie files in `FSW/Nav` with your own.
    - Run Setup never touches your `StadiumGBD`, `ScoreBoardGBD`, `TVLogoGBD` or `MoviesGBD` folders.
 6. **Check the Modules card** on the Dashboard — see [Dashboard Modules](Dashboard-Modules#dashboard-modules). Your old switches carry over as they were. For modules your old `settings.ini` didn't list:
-   - **Team Entrance, Tournament Entrance, Entrance Camera, Goalposts and Stadium Name** are switched on for you.
+   - **Team Entrance, Tournament Entrance, Entrance Camera, Goalposts, Net Mesh and Stadium Name** are switched on for you.
    - **Stadium Net, Chants, Away Chants, Away Club Song, Ball, Adboard, Referee and Wipe** stay off until you turn them on.
 7. **Start FIFA and play a match.** Your existing assignments apply as before. Press **F12** in-game to open the overlay, which the old tool didn't have — see [In-Game Interactive Overlay](Features-Overview#in-game-interactive-overlay).
 

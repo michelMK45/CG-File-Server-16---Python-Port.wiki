@@ -17,6 +17,7 @@ New here? Start with [Getting Started](Getting-Started#getting-started) to insta
 | Stadium | Per-stadium Broadcast camera tuning | `bcgameplay_176/261.dat` setup | [Gameplay Camera Files](Gameplay-Cameras#gameplay-camera-files) |
 | Stadium | Reusing one entrance/exterior camera across stadiums | Shared `FSW/Camera/EntranceScene` packs and their priority over the stadium's own camera | [Entrance Camera Packs](Entrance-Camera-Packs#entrance-camera-packs) |
 | Stadium | Goal net depth, rig, shape and tension | The five net values, where they're edited, and the Tension caveat | [Stadium Net Values](Stadium-Net-Values#stadium-net-values) |
+| Stadium | Changing the goal net's hole pattern (square, hexagonal, small/large) | `FSW/NetMesh` pack layout, where to assign it, and the Net Mesh module | [Net Mesh Packs](Net-Mesh#net-mesh-packs) |
 | Scoreboard / TV Logo / Movie | Scoreboard packs | `ScoreBoardGBD` folder layout and round/tournament/derby/home-team assignment | [Scoreboard packs](Scoreboards) |
 | Scoreboard / TV Logo / Movie | TV Logo packs | `TVLogoGBD` folder layout and assignment | [TV Logo packs](TV-Logos) |
 | Scoreboard / TV Logo / Movie | Movie packs (intro movie / competition bumper) | `MoviesGBD` folder layout, assignment, and video preview | [Movie packs](Movies) |

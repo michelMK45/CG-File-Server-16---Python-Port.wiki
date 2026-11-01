@@ -36,7 +36,7 @@ In-game overlay:
 
 New here? Start with the [Quick guide](Quick-Guide) and [Getting started](Getting-Started); the [Feature index](Feature-Index) lists every setup guide. Coming from the original CGFS16? See [Migrating from CGFS16](Migrating-from-CGFS16).
 
-- **Stadiums:** [Stadium folders & archives](Stadium-Loading) · [Stadium preview images](Stadium-Previews) · [Goalpost models & textures](Goalposts) · [Manual picker & multi-stadium](Manual-Stadium-Picker) · [Stadium net values](Stadium-Net-Values) · [Custom stadium name](Stadium-Display-Name)
+- **Stadiums:** [Stadium folders & archives](Stadium-Loading) · [Stadium preview images](Stadium-Previews) · [Goalpost models & textures](Goalposts) · [Manual picker & multi-stadium](Manual-Stadium-Picker) · [Stadium net values](Stadium-Net-Values) · [Net mesh packs](Net-Mesh) · [Custom stadium name](Stadium-Display-Name)
 - **Cameras:** [Camera packages](Camera-Packages) · [Gameplay camera files](Gameplay-Cameras) · [Entrance camera packs](Entrance-Camera-Packs)
 - **Scoreboards, logos & movies:** [Scoreboards](Scoreboards) · [TV logos](TV-Logos) · [Movies](Movies) · [Derby assignments](Derby-Assignments)
 - **Chants & entrance:** [Chants audio files](Chants-Audio) · [MP3 compatibility (Fix Chant Audio)](MP3-Compatibility) · [Random goal songs & anthems](Random-Goal-Songs) · [Team Entrance](Team-Entrance) · [Tournament / round entrance](Tournament-Round-Entrance)

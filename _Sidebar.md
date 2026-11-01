@@ -16,6 +16,7 @@
 - [Goalpost models & textures](Goalposts)
 - [Manual picker & multi-stadium](Manual-Stadium-Picker)
 - [Stadium net values](Stadium-Net-Values)
+- [Net mesh packs](Net-Mesh)
 - [Custom stadium name](Stadium-Display-Name)
 
 **Cameras**

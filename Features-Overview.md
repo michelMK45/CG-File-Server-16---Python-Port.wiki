@@ -15,7 +15,7 @@ A fullscreen overlay renders directly on top of FIFA 16 — even in exclusive fu
 - A live **scoreboard widget** (both crests, score, match clock) on the dashboard.
 - A **country filter panel** on the Stadiums tab (gamepad Y, or a mouse "Filter" button) with multi-select by country code and an A-Z/Z-A sort toggle.
 - A manual **in-game stadium picker** when random stadium selection is turned off — see [Manual Stadium Picker & Multi-Stadium Assignments](Manual-Stadium-Picker#manual-stadium-picker--multi-stadium-assignments).
-- The Stadiums tab's assign wizard also covers **Goalpost Model** and **Goalpost Texture** (after Police/Pitch/Net), with previews — see [Goalpost Model & Texture Packs](Goalposts#goalpost-model--texture-packs).
+- The Stadiums tab's assign wizard also covers **Goalpost Model**, **Goalpost Texture** and **Net Mesh** (after Police/Pitch/Net), with previews — see [Goalpost Model & Texture Packs](Goalposts#goalpost-model--texture-packs) and [Net Mesh Packs](Net-Mesh#net-mesh-packs).
 - A **Kits** tab with two modes: **Team Kits**, a PES-style home/away editor for each team's kit combinations — see [Team Kits](Kit-Team#in-game-f12-team-kits-editor) — and **Custom Kits**, to pick Kit Sets. Kit Sets and Team combinations can also be cycled with F7–F11 without opening the menu — see [Kit Sets](Kit-Sets#kit-sets).
 - Shows the active assignment mode (Round, Tournament, Derby, Home Team, or Default) for each asset type.
 - The Scoreboards, TV Logos and Movies tabs offer a **Derby** scope next to Home Team / Round / Tournament, to assign a pack to the fixture being played — see [Derby Assignments](Derby-Assignments#derby-assignments).
@@ -33,6 +33,7 @@ A fullscreen overlay renders directly on top of FIFA 16 — even in exclusive fu
 - Per-stadium goalpost **model** and **texture/color** packs — two independent, freely mixable packs instead of one bundled folder — plus crowd-chair replacement (`NoSeats.rx3`) and stadium-specific movies/bumpers. See [Goalpost Model & Texture Packs](Goalposts#goalpost-model--texture-packs).
 - Shared **Entrance Camera** packs: assign one exterior camera to as many stadiums as you like, instead of copying it into each stadium's `EntranceScene/` — see [Entrance Camera Packs](Entrance-Camera-Packs#entrance-camera-packs).
 - Per-stadium **net values** (depth, rig, shape and tension) — see [Stadium Net Values](Stadium-Net-Values#stadium-net-values).
+- Per-stadium **Net Mesh** packs (v1.7.1) that change the goal net's hole pattern, independently of the goalposts — see [Net Mesh Packs](Net-Mesh#net-mesh-packs).
 - Custom pre-match stadium display names (`scoreboardstdname`) now actually render on FIFA's presentation screen — see [Custom Stadium Display Name](Stadium-Display-Name#custom-stadium-display-name).
 - Each of these can be switched on or off individually from the Dashboard's grouped Modules card — see [Dashboard Modules](Dashboard-Modules#dashboard-modules).
 
@@ -76,7 +77,7 @@ Optionally shows your current match, teams, and stadium in your Discord status v
 
 ### Assignment & Settings Editors
 
-Built-in editors read and write `FSW/settings.ini` directly from the UI: stadium/scoreboard/TV logo/movie/ball/referee/wipe/adboard assignments, excluded competitions or rounds, stadium net values (including Tension), per-stadium goalpost and entrance-camera packs, scoreboard display names, and chants entries — changes apply back into the running app immediately where possible.
+Built-in editors read and write `FSW/settings.ini` directly from the UI: stadium/scoreboard/TV logo/movie/ball/referee/wipe/adboard assignments, excluded competitions or rounds, stadium net values (including Tension), per-stadium goalpost, net mesh and entrance-camera packs, scoreboard display names, and chants entries — changes apply back into the running app immediately where possible.
 
 Movie assignment (the quick "Assign Movie" dialog and the larger version in the Settings Editor's Movies/TeamMovies/DerbyMatch tabs) shows a small embedded video preview, audio included — pick a movie and it autoplays right there before you assign it (an Autoplay toggle can turn that off), with a volume slider and a fullscreen button. This decodes through `ffpyplayer` (bundled FFmpeg + SDL2, see [Requirements](Developers#requirements)) — no separate player install needed; if that package is missing from the build, the preview controls are simply disabled with an explanatory note, everything else keeps working normally.
 
