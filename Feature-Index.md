@@ -9,6 +9,9 @@ New here? Start with [Getting Started](Getting-Started#getting-started) to insta
 | Start here | Coming from the original CGFS16 (`Server16.exe`) | Keeping your existing folders and `settings.ini` assignments when switching to the Python port | [Migrating From The Original CGFS16](Migrating-from-CGFS16#migrating-from-the-original-cgfs16) |
 | Start here | Antivirus flags the app or breaks FIFA | Understanding and fixing the false-positive detection | [Antivirus / Windows Defender Warnings](Antivirus#antivirus--windows-defender-warnings) |
 | Overlay | The in-game F12 overlay menu | Opening/closing it, navigation, mouse support, known limitations | [In-Game Interactive Overlay](Features-Overview#in-game-interactive-overlay) |
+| Overlay | FIFA closes a few seconds after starting | The **Inject overlay into FIFA** switch in Settings > Overlay Settings, and what you lose with it off | [Inject overlay into FIFA](Features-Overview#inject-overlay-into-fifa) |
+| In-game menu | Assigning stadiums, scoreboards, TV logos, movies and Team Kits from FIFA's own screens (R3 on the match hub) | Installing it from the Set Up tab, its tabs, FIFA themes | [In-Game CGFS16 Menu](In-Game-Menu#in-game-cgfs16-menu) |
+| In-game menu | Always using the same stadium for a team, round or tournament | **Match stadium** row and the `[ForcedStadium]` section | [In-game menu: Stadium tab](In-Game-Menu#stadium) |
 | Stadium | Loading stadium packs (folders/`.zip`/`.rar`) | Expected stadium folder contents and archive support | [Stadium Folder And Archive Loading](Stadium-Loading#stadium-folder-and-archive-loading) |
 | Stadium | Stadium preview thumbnails | Where to place preview images so they show up in the app/overlay | [Stadium Preview Images](Stadium-Previews#stadium-preview-images) |
 | Stadium | Assigning more than one stadium to a team, or picking manually in-game | Multi-stadium assignments and the manual in-game picker | [Manual Stadium Picker & Multi-Stadium Assignments](Manual-Stadium-Picker#manual-stadium-picker--multi-stadium-assignments) |
@@ -19,6 +22,7 @@ New here? Start with [Getting Started](Getting-Started#getting-started) to insta
 | Stadium | Goal net depth, rig, shape and tension | The five net values, where they're edited, and the Tension caveat | [Stadium Net Values](Stadium-Net-Values#stadium-net-values) |
 | Stadium | Changing the goal net's hole pattern (square, hexagonal, small/large) | `FSW/NetMesh` pack layout, where to assign it, and the Net Mesh module | [Net Mesh Packs](Net-Mesh#net-mesh-packs) |
 | Scoreboard / TV Logo / Movie | Scoreboard packs | `ScoreBoardGBD` folder layout and round/tournament/derby/home-team assignment | [Scoreboard packs](Scoreboards) |
+| Scoreboard / TV Logo / Movie | Pack crests or fonts staying in FIFA's menus after the match | How crests are restored, and the optional `FSW/ScoreBoardDefaults/` folder | [Scoreboard crests restored after the match](Scoreboards#scoreboard-crests-restored-after-the-match) |
 | Scoreboard / TV Logo / Movie | TV Logo packs | `TVLogoGBD` folder layout and assignment | [TV Logo packs](TV-Logos) |
 | Scoreboard / TV Logo / Movie | Movie packs (intro movie / competition bumper) | `MoviesGBD` folder layout, assignment, and video preview | [Movie packs](Movies) |
 | Scoreboard / TV Logo / Movie | A scoreboard, TV logo or movie for one specific fixture | Derby keys (`<home id>vs<away id>`), where to assign them, and their place in the priority order | [Derby Assignments](Derby-Assignments#derby-assignments) |

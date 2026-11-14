@@ -23,7 +23,7 @@ The **Team** subtab (the first one in **Kits**) mixes shirt, shorts and socks fr
 
 Every change is saved at once to the team's `data/fifarna/lua/assignments/teams/team_<id>.lua` and **applies from the next match**. The first change backs up the untouched file to `teams/kitmixer_backups/team_<id>.lua.bak`.
 
-Each card shows a drawing of the mixed kit. Click any drawing to open a larger view.
+Each card shows a drawing of the mixed kit. Click any drawing to open a larger view. Since v1.8.0 the drawings are 3D, made from FIFA 16's own kit models with the right collar for each shirt (see [Kit drawings](Kits#kit-drawings)).
 
 <img src="images/kit-mixer-team.png" alt="kit-mixer-team" width="100%">
 
@@ -78,6 +78,15 @@ Each press is saved at once to `team_<id>.lua`, and the carousel draws the previ
 
 <img src="images/kit-mixer-team-combination-overlay.png" alt="kit-mixer-team-combination-overaly" width="100%">
 
+### In-game menu: Kits tab
+
+The [in-game CGFS16 menu](In-Game-Menu) (v1.8.0, **R3 on the match hub**) has a **Kits** tab with one row for the home team and one for the away team. Each row lists the team's **Original kits** plus the combinations saved here, each with its drawing. Pick one per side and leave with **BACK**: both sides are saved to the team's `team_<id>.lua`, and this tab refreshes.
+
+- Changes made here, in the F12 editor or with the F7–F10 hotkeys show up in the menu.
+- A side is not saved if that team's combinations changed in the app while the menu was open, so a deleted combination never shifts your pick onto another one.
+- It needs the same Revolution Mod V1.3.5 `player.lua`. Without a match, or without saved combinations, the tab says so.
+- The menu only picks combinations. Creating or editing them, the forced goalkeeper and Custom kits stay in this tab and the F12 overlay. As everywhere else, the kits apply when the match loads.
+
 ### Changing the keys
 
 The Team Kits shortcut (F12 or Select held) and the F7–F11 kit hotkeys can be rebound in **Settings > Controls**. See [Custom Controls](Controls).
@@ -94,3 +103,4 @@ Video tutorial (by dinei):
 - [Kit Sets & hotkeys](Kit-Sets): the **Custom Simple** subtab and the F7–F11 hotkeys for kit sets
 - [Kit Mixer packages](Kit-Mixer): the **Custom Advanced** subtab
 - [Custom Controls](Controls): rebinding the overlay and kit keys
+- [In-game CGFS16 menu](In-Game-Menu): picking combinations from FIFA's own screens (R3)

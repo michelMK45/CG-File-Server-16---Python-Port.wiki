@@ -13,5 +13,6 @@ MoviesGBD/<pack name>/
 - If a stadium has its own `StadiumMovie.vp8`/`StadiumBumper.big` (see [Stadium Folder And Archive Loading](Stadium-Loading)), that takes priority over a Movie assignment for that match.
 - Falls back to the vanilla default under `FSW/Nav` whenever nothing is assigned or the module is disabled, so turning the module off never leaves the game without a movie.
 - Requires the **Movies** module enabled in the [Modules card](Dashboard-Modules).
+- Movies can also be assigned from FIFA's own screens with the [in-game CGFS16 menu](In-Game-Menu#movies) (R3 on the match hub), where the pack's intro plays muted as the preview.
 
 See also: [Scoreboard packs](Scoreboards) · [TV Logo packs](TV-Logos) · [Derby Assignments](Derby-Assignments)

@@ -8,6 +8,7 @@
 - [Expected FIFA folder layout](FIFA-Folder-Layout)
 - [Feature index](Feature-Index)
 - [Features overview](Features-Overview)
+- [In-game CGFS16 menu (R3)](In-Game-Menu)
 
 **Stadiums**
 

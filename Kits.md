@@ -8,11 +8,15 @@ The **Kits** tab has three subtabs, and each one has its own page in this wiki. 
 | Source files | The team's kits already in the game | `FSW/Kits/<name>/packs/<pack_name>/` | `FSW/Kits/<name>/` |
 | Writes | A block in `team_<id>.lua` (no `.rx3` touched) | Kit files copied into `data/` | Mixed `.rx3` and other kit files in `data/` |
 | Needs | Revolution Mod V1.3.5 `player.lua` | Nothing extra (numbers/name color need Rev Mod) | Nothing extra (numbers/name color need Rev Mod) |
-| In-game | **F12 > Kits > Team Kits** editor, plus F11 **Team combination** mode | **F12 > Kits > Custom Kits**, plus the **F7–F11** hotkeys | Applied from the main window |
+| In-game | **F12 > Kits > Team Kits** editor, F11 **Team combination** mode, and the [in-game menu](In-Game-Menu#kits)'s **Kits** tab (R3) | **F12 > Kits > Custom Kits**, plus the **F7–F11** hotkeys | Applied from the main window |
 | Best for | Home shirt with away shorts, and similar mixes | Dropping in a community kit pack and using it | Building or customizing your own kits |
 | Wiki page | [Team Kits](Kit-Team) | [Kit Sets & hotkeys](Kit-Sets) | [Kit Mixer packages](Kit-Mixer) |
 
+### Kit drawings
+
 All three subtabs show a drawing of the kit. Click a drawing to open a larger view. The drawings are cached in `runtime/kit_art_cache`; **Clean Cache** removes them.
+
+Since v1.8.0 the drawings in Kits > Team, Custom Simple, Custom Advanced, the F12 Team Kits editor and the [in-game menu](In-Game-Menu#kits) are **3D**: they are rendered from FIFA 16's own shirt, shorts and sock models with the kit's textures. Each shirt uses its collar type, read from the team's `team_<id>.lua`, or from a `teamkits.txt` export if there is one. The previous flat drawing is used as a fallback. Drawings made by earlier versions are redrawn automatically the first time. Thanks to the forum contributor whose build this comes from.
 
 ### Which one do I need?
 

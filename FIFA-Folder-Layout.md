@@ -25,6 +25,7 @@ FIFA 16/
     Police/
     Referee/
     ScoreBoard/
+    ScoreBoardDefaults/   (optional, v1.8.0)
     Stadium/
     TVLogo/
     Wipe/
@@ -35,7 +36,15 @@ FIFA 16/
   ScoreBoardGBD/
   TVLogoGBD/
   MoviesGBD/
+  data/
+    ui/
+      cgfs16/             (written by Server 16 for the in-game menu, v1.8.0)
+  _cgfs16_ingame/         (in-game menu install state and backups, v1.8.0)
 ```
+
+`FSW/ScoreBoardDefaults/` is optional: it holds your "normal" crests and fonts, with the same layout as `data/ui`, so they come back after a match with a scoreboard pack — see [Scoreboard crests restored after the match](Scoreboards#scoreboard-crests-restored-after-the-match).
+
+`data/ui/cgfs16/` and `_cgfs16_ingame/` only exist once the [in-game CGFS16 menu](In-Game-Menu) is installed from the Set Up tab. Don't edit them by hand: **Uninstall in-game menu** uses `_cgfs16_ingame/` to put back the game files the menu changed.
 
 For pitch, net, and police assets, the current code supports both the root `FSW` folders and the older `FSW/Images` folders:
 

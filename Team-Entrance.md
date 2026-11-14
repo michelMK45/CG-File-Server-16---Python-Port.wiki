@@ -20,6 +20,8 @@ after the ball is in play. This works at any *Half Length* setting. Earlier vers
 kickoff only by how fast the match clock runs, which never fired on long halves (about 10 minutes
 and up) and left the Chants tab on "Waiting for kick-off" for the whole match.
 
+**With the Movies module off** (v1.8.0 fix), FIFA loads the match behind the skill game on the loading screen instead of the TV intro. The anthem used to start on the skill game's instructions screen, and pressing A to play cut it. It now waits for the pre-match scene before playing.
+
 If a team has no `Entrance.mp3` or no `[chantsid]` mapping, the feature silently skips that team
 without affecting anything else. Enable/disable it from the Modules card (`TeamEntrance`), and
 tune volume/delay from the same chants settings editor used for the rest of `[chantsid]`.

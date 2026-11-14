@@ -18,10 +18,23 @@ A fullscreen overlay renders directly on top of FIFA 16 — even in exclusive fu
 - The Stadiums tab's assign wizard also covers **Goalpost Model**, **Goalpost Texture** and **Net Mesh** (after Police/Pitch/Net), with previews — see [Goalpost Model & Texture Packs](Goalposts#goalpost-model--texture-packs) and [Net Mesh Packs](Net-Mesh#net-mesh-packs).
 - A **Kits** tab with two modes: **Team Kits**, a PES-style home/away editor for each team's kit combinations — see [Team Kits](Kit-Team#in-game-f12-team-kits-editor) — and **Custom Kits**, to pick Kit Sets. Kit Sets and Team combinations can also be cycled with F7–F11 without opening the menu — see [Kit Sets](Kit-Sets#kit-sets).
 - Shows the active assignment mode (Round, Tournament, Derby, Home Team, or Default) for each asset type.
+- Prefer FIFA's own menus? Most of these assignments can also be made from the [in-game CGFS16 menu](In-Game-Menu) (R3 on the match hub).
 - The Scoreboards, TV Logos and Movies tabs offer a **Derby** scope next to Home Team / Round / Tournament, to assign a pack to the fixture being played — see [Derby Assignments](Derby-Assignments#derby-assignments).
 - Can be disabled entirely from the settings panel if you only want the desktop window; an overlay performance mode is also available for lower-end setups, which skips thumbnail/preview rendering in the overlay.
 
 ⚠ **Known limitation:** a mouse click can still also reach FIFA's own menu underneath while the overlay is open, since FIFA reads mouse input through exclusive DirectInput rather than window messages. Mouse works fine for navigating the CGFS menu itself — just be mindful of where you click on screen while it's open.
+
+#### Inject overlay into FIFA
+
+**Settings > Overlay Settings** has an **Inject overlay into FIFA** switch (v1.8.0), on by default. **If FIFA closes a few seconds after starting, turn it off:** Server 16 then never loads its overlay into the game.
+
+Without the overlay there is no F12 menu, no in-game or stadium loading notices and no kit carousel, and the stadium is picked at random instead of with the [picker](Manual-Stadium-Picker). Everything else keeps working, including the [in-game CGFS16 menu](In-Game-Menu), which is part of FIFA's own screens. If FIFA is already running when you turn it off, the overlay disappears at once but stays loaded until FIFA closes.
+
+The other overlay switches only mean something while the overlay is injected, so they are greyed out while this one is off. The **Show notifications** toggle (called **Show loading notification** before v1.8.0) now sits next to **Enable in-game overlay**.
+
+### In-Game CGFS16 Menu (R3)
+
+Since v1.8.0 there is also a Server 16 menu built into **FIFA 16's own interface**, styled like FIFA's Game Settings screen. Press **R3 on the pre-match match hub** to assign stadiums (with their police, pitch, net, goalposts, net mesh and entrance camera), scoreboards, TV logos, movies and each side's Team Kits combination, then leave with BACK and Server 16 saves and applies your choices. Its **Match stadium** row keeps one stadium for every match of an assignment. It is installed and updated from the Set Up tab, repairs itself after a FIFA theme switch, and comes in FIFA's 16 languages. See [In-Game CGFS16 Menu](In-Game-Menu#in-game-cgfs16-menu).
 
 ### Stadium Management
 
@@ -48,6 +61,7 @@ Build a custom kit per team and kit type (home / away / keeper / third) without 
 - **Team** — mix shirt, shorts and socks from the team's own kits, in several named combinations per team, with a Home/Away choice and a forced goalkeeper per side. No `.rx3` is touched; it needs the Revolution Mod V1.3.5 Lua. Also editable in-game from the F12 overlay. See [Team Kits](Kit-Team#team-kits).
 - **Custom Advanced** — mix a jersey texture from one kit source with the shorts/socks from a different source, applied live; swap kit numbers and the kit-selection UI thumbnail independently of the jersey texture; pick a jersey name text color, including ready-made swatches parsed from any Lua bundled with the kit source; selectively restore exactly what you changed — texture, numbers, thumbnail, or name color — for one team + kit type, without touching the rest.
 - **Custom Simple (Kit Sets)** — pick a ready-made kit set (jersey + numbers + thumbnail together) and apply it in one action, with an optional linked goalkeeper kit per tournament; cycle through kit sets in-game with **F7–F11** without opening the menu at all. See [Kit Sets](Kit-Sets#kit-sets).
+- **3D kit drawings** (v1.8.0): the kit pictures in every subtab, the F12 Team Kits editor and the in-game menu are rendered from FIFA 16's own shirt, shorts and sock models with the kit's textures, with the right collar for each shirt. See the [Kits overview](Kits#kit-drawings).
 - Kit-selection UI thumbnails can now be baked directly from a loose `.png`/`.jpg` image instead of needing a hand-prepared `.dds` file.
 - Browsable **Team Picker** dialogs with crest previews and search replace plain dropdowns in the "Pick Team" flow.
 
