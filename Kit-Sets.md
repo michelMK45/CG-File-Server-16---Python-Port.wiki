@@ -1,6 +1,6 @@
 ## Kit Sets
 
-The **Custom Simple** subtab of **Kits** (called **Simple** before v1.7.0) lets you apply a ready-made kit set — jersey, numbers, and UI thumbnail together — in one action, instead of mixing each piece by hand in **Custom Advanced**. To combine a team's own kits instead (home shirt with away shorts, for example), see [Team Kits](Kit-Team). Kit sets live under a `packs` subfolder of the same per-team kit source used above:
+The **Custom Simple** subtab of **Kits** lets you apply a ready-made kit set — jersey, numbers, and UI thumbnail together — in one action, instead of mixing each piece by hand in **Custom Advanced**. To combine a team's own kits instead (home shirt with away shorts, for example), see [Team Kits](Kit-Team). Kit sets live under a `packs` subfolder of the same per-team kit source used above:
 
 ```text
 FSW/Kits/<name>/packs/<pack_name>/
@@ -49,7 +49,7 @@ Each immediate subfolder of `packs/` is offered as one selectable kit set. An **
 
 The selected kit set is drawn next to its UI thumbnail. Click the drawing to open a larger view.
 
-In-game, the overlay's **Kits** tab first asks **Team Kits** or **Custom Kits** (since v1.7.0). **Custom Kits** walks side → kit type → kit set the same way the Stadiums tab does; **Team Kits** opens the [Team Kits editor](Kit-Team#in-game-f12-team-kits-editor). These hotkeys cycle kit sets without opening the menu at all, shown as a stacked prev/current/next carousel:
+In-game, the overlay's **Kits** tab first asks **Team Kits** or **Custom Kits**. **Custom Kits** walks side → kit type → kit set the same way the Stadiums tab does; **Team Kits** opens the [Team Kits editor](Kit-Team#in-game-f12-team-kits-editor). These hotkeys cycle kit sets without opening the menu at all, shown as a stacked prev/current/next carousel:
 
 - **F7 / F8** — home team previous / next kit set
 - **F9 / F10** — away team previous / next kit set

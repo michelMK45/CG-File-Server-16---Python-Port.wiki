@@ -16,7 +16,7 @@
 - [Stadium preview images](Stadium-Previews)
 - [Goalpost models & textures](Goalposts)
 - [Manual picker & multi-stadium](Manual-Stadium-Picker)
-- [Stadium net values](Stadium-Net-Values)
+- [Stadium net values, tension & ropes](Stadium-Net-Values)
 - [Net mesh packs](Net-Mesh)
 - [Custom stadium name](Stadium-Display-Name)
 
@@ -64,6 +64,7 @@
 - [Custom controls (key bindings)](Controls)
 - [Gamepads bridge](Gamepads)
 - [Custom substitutions](Substitutions)
+- [Plugins tab (Plugin Loader)](Plugins)
 - [Discord: own Client ID](Discord)
 
 **Project**

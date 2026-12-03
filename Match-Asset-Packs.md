@@ -17,7 +17,7 @@ All four modules are assigned per round only (no per-stadium folders). When a pa
 
 ### Replacing and restoring game files
 
-Pack files are installed with their own names, so a file named like one the game already ships (e.g. `specificwipe_0_996_0.rx3`) **replaces** it. The replaced original is backed up to `FSW/.wipe_backup/`, `FSW/.ball_backup/`, `FSW/.referee_backup/`, `FSW/.adboard_backup/` or `FSW/.cornerflag_backup/` the first time and put back automatically on the next apply that no longer wants it — a round with nothing assigned, a different pack, a missing pack folder, or the module switched off. Only files the pack itself installed are ever restored or deleted (Referee shares `data/sceneassets/kit` with team kits, which are left alone). Files copied by earlier versions have no backup.
+Pack files are installed with their own names, so a file named like one the game already ships (e.g. `specificwipe_0_996_0.rx3`) **replaces** it. The replaced original is backed up to `FSW/.wipe_backup/`, `FSW/.ball_backup/`, `FSW/.referee_backup/`, `FSW/.adboard_backup/` or `FSW/.cornerflag_backup/` the first time and put back automatically on the next apply that no longer wants it — a round with nothing assigned, a different pack, a missing pack folder, or the module switched off. Only files the pack itself installed are ever restored or deleted (Referee shares `data/sceneassets/kit` with team kits, which are left alone).
 
 ### Pack ids are matched to the match
 

@@ -1,6 +1,6 @@
 ## In-Game CGFS16 Menu
 
-Since v1.8.0, Server 16 has a menu **inside FIFA 16's own interface**. It looks like FIFA's Game Settings screen: tabs, rows with `< value >`, and a picture or video preview at the top right. From it you can assign stadiums, scoreboards, TV logos and movies, and pick each side's Team Kits combination, without leaving the game or opening the F12 overlay.
+Server 16 has a menu **inside FIFA 16's own interface**. It looks like FIFA's Game Settings screen: tabs, rows with `< value >`, and a picture or video preview at the top right. From it you can assign stadiums, scoreboards, TV logos and movies, and pick each side's Team Kits combination, without leaving the game or opening the F12 overlay.
 
 > The in-game menu and the [F12 overlay](Features-Overview#in-game-interactive-overlay) are two separate things. The overlay is drawn on top of FIFA by Server 16. The in-game menu is part of FIFA's own screens and works with any controller FIFA reads. You can use both.
 
@@ -66,7 +66,7 @@ See [Team Kits](Kit-Team#in-game-menu-kits-tab).
 
 ### FIFA themes
 
-A FIFA theme (for example FIP's theme switcher) ships its own match hub and navigation files. In earlier builds this removed R3. Now:
+A FIFA theme (for example FIP's theme switcher) ships its own match hub and navigation files. Server 16 handles this:
 
 - Any match hub is hooked when the menu is installed, including a theme's own.
 - A theme's match hub is kept as the original, so uninstalling the menu puts the theme's file back.

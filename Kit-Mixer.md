@@ -1,6 +1,6 @@
 ## Kit Mixer: Custom Advanced
 
-The **Custom Advanced** subtab of **Kits** (called **Advanced** before v1.7.0) lets you mix each piece of a kit by hand (jersey, numbers, name color) instead of applying a whole ready-made set. It builds on the per-team kit source described below. A **Result** column draws the kit you are building: the shirt from the Jersey source, the shorts and socks from the Shorts source. Click it to open a larger view.
+The **Custom Advanced** subtab of **Kits** lets you mix each piece of a kit by hand (jersey, numbers, name color) instead of applying a whole ready-made set. It builds on the per-team kit source described below. A **Result** column draws the kit you are building: the shirt from the Jersey source, the shorts and socks from the Shorts source. Click it to open a larger view.
 
 > Just want to apply a downloaded kit pack in one click? Use **Custom Simple** instead, see [Kit Sets & hotkeys](Kit-Sets). Want to combine a team's own kits (home shirt with away shorts, for example)? Use [Team Kits](Kit-Team). For a comparison of the three subtabs, see the [Kits overview](Kits).
 

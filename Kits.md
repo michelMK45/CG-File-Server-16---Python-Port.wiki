@@ -1,6 +1,6 @@
 ## Kits
 
-The **Kits** tab has three subtabs, and each one has its own page in this wiki. Since v1.7.0 they are named **Team**, **Custom Simple** and **Custom Advanced** (Custom Simple and Custom Advanced were called Simple and Advanced before).
+The **Kits** tab has three subtabs, and each one has its own page in this wiki. They are named **Team**, **Custom Simple** and **Custom Advanced**.
 
 | | **Team** | **Custom Simple** | **Custom Advanced** |
 |---|---|---|---|
@@ -16,7 +16,7 @@ The **Kits** tab has three subtabs, and each one has its own page in this wiki. 
 
 All three subtabs show a drawing of the kit. Click a drawing to open a larger view. The drawings are cached in `runtime/kit_art_cache`; **Clean Cache** removes them.
 
-Since v1.8.0 the drawings in Kits > Team, Custom Simple, Custom Advanced, the F12 Team Kits editor and the [in-game menu](In-Game-Menu#kits) are **3D**: they are rendered from FIFA 16's own shirt, shorts and sock models with the kit's textures. Each shirt uses its collar type, read from the team's `team_<id>.lua`, or from a `teamkits.txt` export if there is one. The previous flat drawing is used as a fallback. Drawings made by earlier versions are redrawn automatically the first time. Thanks to the forum contributor whose build this comes from.
+The drawings in Kits > Team, Custom Simple, Custom Advanced, the F12 Team Kits editor and the [in-game menu](In-Game-Menu#kits) are **3D**: they are rendered from FIFA 16's own shirt, shorts and sock models with the kit's textures. Each shirt uses its collar type, read from the team's `team_<id>.lua`, or from a `teamkits.txt` export if there is one. The previous flat drawing is used as a fallback. Thanks to the forum contributor whose build this comes from.
 
 ### Which one do I need?
 

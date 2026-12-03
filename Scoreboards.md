@@ -15,7 +15,7 @@ ScoreBoardGBD/<pack name>/
 
 ### Scoreboard crests restored after the match
 
-Some scoreboard packs also include team crests (`imgassets/crest*`) or fonts. Before v1.8.0 these changed FIFA's menus permanently: the pack's crests stayed in team selection and everywhere else after the match. Now every pack file outside `game/` is tracked, and the original is put back:
+Some scoreboard packs also include team crests (`imgassets/crest*`) or fonts, which would otherwise stay in team selection and the rest of FIFA's menus after the match. To avoid that, every pack file outside `game/` is tracked, and the original is put back:
 
 - when you enter team selection,
 - after a Career or Tournament match, on the hub after the results screen (not at half-time or in the pause menu),
@@ -23,7 +23,7 @@ Some scoreboard packs also include team crests (`imgassets/crest*`) or fonts. Be
 
 #### Installs that already have pack crests
 
-If your install already has special crests left by earlier versions, Server 16 can't know which files were the "normal" ones. Put your normal files in the optional `FSW/ScoreBoardDefaults/` folder, with the same layout as `data/ui`. For example:
+If your install already has special crests left behind by a scoreboard pack, Server 16 can't know which files were the "normal" ones. Put your normal files in the optional `FSW/ScoreBoardDefaults/` folder, with the same layout as `data/ui`. For example:
 
 ```text
 FSW/ScoreBoardDefaults/imgAssets/crest/light/l241.dds

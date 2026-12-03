@@ -10,7 +10,7 @@ If **Inject overlay into FIFA** is off (Settings > Overlay Settings), the picker
 
 ### Always the same stadium: Match stadium
 
-Since v1.8.0 the [in-game CGFS16 menu](In-Game-Menu#stadium)'s **Stadium** tab has a **Match stadium** row. Pick one of the assignment's stadiums there and it is used for **every** match of that assignment (home team, round or tournament), even after restarting the app, instead of the random choice or the picker. This works in random mode too. Set it back to **Picker/Random** to go back to the usual behaviour.
+The [in-game CGFS16 menu](In-Game-Menu#stadium)'s **Stadium** tab has a **Match stadium** row. Pick one of the assignment's stadiums there and it is used for **every** match of that assignment (home team, round or tournament), even after restarting the app, instead of the random choice or the picker. This works in random mode too. Set it back to **Picker/Random** to go back to the usual behaviour.
 
 The choice is stored in `FSW/settings.ini`:
 

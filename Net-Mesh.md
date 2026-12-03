@@ -1,6 +1,6 @@
 ## Net Mesh Packs
 
-Since v1.7.1, a stadium can swap the **hole pattern of its goal net** (square, hexagonal, small or large holes) with a **Net Mesh** pack. It is independent of [Goalpost Model & Texture Packs](Goalposts#goalpost-model--texture-packs) and of the [Stadium Net Values](Stadium-Net-Values#stadium-net-values) (physics): any combination of the three works.
+A stadium can swap the **hole pattern of its goal net** (square, hexagonal, small or large holes) with a **Net Mesh** pack. It is independent of [Goalpost Model & Texture Packs](Goalposts#goalpost-model--texture-packs) and of the [Stadium Net Values](Stadium-Net-Values#stadium-net-values) (physics): any combination of the three works.
 
 A net's pattern is not geometry, it is a texture: a color image whose alpha channel cuts the holes, plus a normal map. A pack only has to provide that image.
 
@@ -49,8 +49,8 @@ Leaving it on `None` keeps the stadium's own net.
 
 ### Module switch
 
-Packs are only applied while the **Net Mesh** module is on (Dashboard → Modules → Stadium). It has its own switch, independent of **Goalposts**. It is on by default, including on installs that predate it. With it off the stadium's own net is used, the picks stay saved, and a **Net Mesh (OFF)** warning toast shows when the stadium has a pack assigned that was skipped.
+Packs are only applied while the **Net Mesh** module is on (Dashboard → Modules → Stadium). It has its own switch, independent of **Goalposts**. It is on by default. With it off the stadium's own net is used, the picks stay saved, and a **Net Mesh (OFF)** warning toast shows when the stadium has a pack assigned that was skipped.
 
 ### Sample packs
 
-**Setup → Extra assets → Net Mesh Packs** copies seven sample patterns into `FSW/NetMesh` (unchecked by default; it merges beside your own packs, never over them): **Square**, **Square Small**, **Square Default**, **Hex 1**, **Hex 2**, **Hex Small** and **Hex Default**.
+**Setup → Extra assets → Net Mesh Packs** copies nine sample patterns into `FSW/NetMesh` (unchecked by default; it merges beside your own packs, never over them): **Square**, **Square Small**, **Square Default**, **Square 2 by raldney**, **Hex 1**, **Hex 2**, **Hex 3 by raldney**, **Hex Small** and **Hex Default**. If the two by raldney are missing on an existing install, tick that item and run Setup again (with `FSW/settings.ini` unticked).

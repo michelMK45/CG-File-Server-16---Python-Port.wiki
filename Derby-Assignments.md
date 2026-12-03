@@ -1,6 +1,6 @@
 ## Derby Assignments
 
-A **derby** assignment targets one specific fixture instead of a team or a competition — a dedicated scoreboard, TV logo or movie for El Clásico, say. Movies already had this (`[DerbyMatch]`); scoreboards and TV logos now have it too. The key is `<home team id>vs<away team id>`, using the team ids the Dashboard shows, and the value is the pack's folder name:
+A **derby** assignment targets one specific fixture instead of a team or a competition — a dedicated scoreboard, TV logo or movie for El Clásico, say. It is available for movies (`[DerbyMatch]`), scoreboards and TV logos. The key is `<home team id>vs<away team id>`, using the team ids the Dashboard shows, and the value is the pack's folder name:
 
 ```ini
 [DerbyScoreBoard]

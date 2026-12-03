@@ -6,7 +6,7 @@ The **Team** subtab (the first one in **Kits**) mixes shirt, shorts and socks fr
 
 ### Requirements
 
-- The **Revolution Mod V1.3.5** `player.lua` in `data/fifarna/lua/assets`. Install it from the **Set Up** tab; v1.7.0 ships v1.3.5. An older `player.lua` (V1.0, for example) can't apply combinations, so the tab, the F12 editor and the F11 mode turn read-only and say why. If you are using a patch like **FIP** you don't have to worry about this.
+- The **Revolution Mod V1.3.5** `player.lua` in `data/fifarna/lua/assets`. Install it from the **Set Up** tab; Server 16 ships V1.3.5. An older `player.lua` (V1.0, for example) can't apply combinations, so the tab, the F12 editor and the F11 mode turn read-only and say why. If you are using a patch like **FIP** you don't have to worry about this.
 - Kit drawings are only made from loose kit files in `data/sceneassets/kit/kit_<team_id>_<kittype>_<tourn_id>.rx3`. A team without loose kits gets grey drawings. Its combinations still work if the kits are in the game's archives. Running the [Assets Extractor](Assets-Extractor#assets-extractor-details) once (Kit Textures) gives every team loose kits on a **vanilla** install.
 
 ### Using the Team tab
@@ -23,7 +23,7 @@ The **Team** subtab (the first one in **Kits**) mixes shirt, shorts and socks fr
 
 Every change is saved at once to the team's `data/fifarna/lua/assignments/teams/team_<id>.lua` and **applies from the next match**. The first change backs up the untouched file to `teams/kitmixer_backups/team_<id>.lua.bak`.
 
-Each card shows a drawing of the mixed kit. Click any drawing to open a larger view. Since v1.8.0 the drawings are 3D, made from FIFA 16's own kit models with the right collar for each shirt (see [Kit drawings](Kits#kit-drawings)).
+Each card shows a drawing of the mixed kit. Click any drawing to open a larger view. The drawings are 3D, made from FIFA 16's own kit models with the right collar for each shirt (see [Kit drawings](Kits#kit-drawings)).
 
 <img src="images/kit-mixer-team.png" alt="kit-mixer-team" width="100%">
 
@@ -38,7 +38,7 @@ Each card shows a drawing of the mixed kit. Click any drawing to open a larger v
 
 ### In-game: F12 Team Kits editor
 
-The overlay's **Kits** tab now starts on a **Team Kits / Custom Kits** chooser and remembers the last one used. **Custom Kits** is the previous flow (side → kit type → kit set, see [Kit Sets](Kit-Sets)).
+The overlay's **Kits** tab starts on a **Team Kits / Custom Kits** chooser and remembers the last one used. **Custom Kits** goes side → kit type → kit set (see [Kit Sets](Kit-Sets)).
 
 **Team Kits** is a PES-style editor split in two halves: the home team on the left and the away team on the right. Each half shows the team's crest and name, the kit drawn large with the forced goalkeeper small in the corner, and six rows:
 
@@ -69,7 +69,7 @@ Drawings are made in the background, so a garment swaps instantly. All kits of b
 
 ### In-game: F11 "Team combination" mode
 
-**F11** now cycles five steps: Home → Away → Keeper → Third → **Team combination**. In Team combination mode:
+**F11** cycles five steps: Home → Away → Keeper → Third → **Team combination**. In Team combination mode:
 
 - **F7 / F8** step the home team's combination (original kits plus the saved ones).
 - **F9 / F10** step the away team's combination.
@@ -80,7 +80,7 @@ Each press is saved at once to `team_<id>.lua`, and the carousel draws the previ
 
 ### In-game menu: Kits tab
 
-The [in-game CGFS16 menu](In-Game-Menu) (v1.8.0, **R3 on the match hub**) has a **Kits** tab with one row for the home team and one for the away team. Each row lists the team's **Original kits** plus the combinations saved here, each with its drawing. Pick one per side and leave with **BACK**: both sides are saved to the team's `team_<id>.lua`, and this tab refreshes.
+The [in-game CGFS16 menu](In-Game-Menu) (**R3 on the match hub**) has a **Kits** tab with one row for the home team and one for the away team. Each row lists the team's **Original kits** plus the combinations saved here, each with its drawing. Pick one per side and leave with **BACK**: both sides are saved to the team's `team_<id>.lua`, and this tab refreshes.
 
 - Changes made here, in the F12 editor or with the F7–F10 hotkeys show up in the menu.
 - A side is not saved if that team's combinations changed in the app while the menu was open, so a deleted combination never shifts your pick onto another one.

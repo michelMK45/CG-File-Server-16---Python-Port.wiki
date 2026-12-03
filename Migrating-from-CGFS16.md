@@ -7,7 +7,7 @@ If your were using the original CGFS16 (`Server16.exe`, installed with `CGFS16 S
 | What | Where it lives | Notes |
 |---|---|---|
 | Assignments and module switches | `FSW/settings.ini` | Read as-is, including the old `<id>=<stadium>,<police>,<pitch>,<net>` stadium lines. Section names match regardless of case (`[HomeTeamScoreBoard]` = `[hometeamscoreboard]`). |
-| Stadiums | `StadiumGBD/<stadium name>/` | Same layout. `.zip` / `.rar` archives also work now, see [Stadium folders & archives](Stadium-Loading). |
+| Stadiums | `StadiumGBD/<stadium name>/` | Same layout. `.zip` / `.rar` archives work too, see [Stadium folders & archives](Stadium-Loading). |
 | Scoreboards | `ScoreBoardGBD/<pack name>/` | Same layout. |
 | TV logos | `TVLogoGBD/<pack name>/` | Same layout. |
 | Movies | `MoviesGBD/<pack name>/` | Same `bootflowoutro.vp8` / `bumper.big`. |
@@ -34,7 +34,7 @@ If your were using the original CGFS16 (`Server16.exe`, installed with `CGFS16 S
 - **App settings live in `runtime/settings.json`**, next to the exe (FIFA path, overlay, language…). Assignments stay in `FSW/settings.ini`.
 - **Comment lines in `settings.ini` are dropped** the first time the app saves it, e.g. the old `CG Server 16 by Shawminator` banner. Your assignments are not affected.
 - **New features add their own sections** to `settings.ini` (`[kitsid]`, `[ball]`, `[stadiumentrancecam]`…) as you use them. There's nothing to add by hand.
-- **Stadium preview images** are new: put them in `StadiumGBD/render/thumbnail/stadium/`, see [Stadium Preview Images](Stadium-Previews#stadium-preview-images).
+- **Stadium preview images** go in `StadiumGBD/render/thumbnail/stadium/`, see [Stadium Preview Images](Stadium-Previews#stadium-preview-images).
 - **On a vanilla install**, run the [Assets Extractor](Assets-Extractor#assets-extractor-details) once if you want to use Kit Mixer. Skip it on a total-conversion mod like FIP.
 
 ### Old files in the FIFA folder

@@ -36,16 +36,14 @@ In-game overlay:
 
 New here? Start with the [Quick guide](Quick-Guide) and [Getting started](Getting-Started); the [Feature index](Feature-Index) lists every setup guide. Coming from the original CGFS16? See [Migrating from CGFS16](Migrating-from-CGFS16).
 
-**New in v1.8.0:** the [In-game CGFS16 menu](In-Game-Menu), a Server 16 menu inside FIFA 16's own interface (R3 on the match hub), installed from the Set Up tab. Also 3D kit drawings, scoreboard crests restored after each match, and an **Inject overlay into FIFA** switch for setups where FIFA closes right after starting.
-
 - **In-game:** [In-game CGFS16 menu (R3)](In-Game-Menu) · [F12 overlay](Features-Overview#in-game-interactive-overlay)
-- **Stadiums:** [Stadium folders & archives](Stadium-Loading) · [Stadium preview images](Stadium-Previews) · [Goalpost models & textures](Goalposts) · [Manual picker & multi-stadium](Manual-Stadium-Picker) · [Stadium net values](Stadium-Net-Values) · [Net mesh packs](Net-Mesh) · [Custom stadium name](Stadium-Display-Name)
+- **Stadiums:** [Stadium folders & archives](Stadium-Loading) · [Stadium preview images](Stadium-Previews) · [Goalpost models & textures](Goalposts) · [Manual picker & multi-stadium](Manual-Stadium-Picker) · [Stadium net values, tension & ropes](Stadium-Net-Values) · [Net mesh packs](Net-Mesh) · [Custom stadium name](Stadium-Display-Name)
 - **Cameras:** [Camera packages](Camera-Packages) · [Gameplay camera files](Gameplay-Cameras) · [Entrance camera packs](Entrance-Camera-Packs)
 - **Scoreboards, logos & movies:** [Scoreboards](Scoreboards) · [TV logos](TV-Logos) · [Movies](Movies) · [Derby assignments](Derby-Assignments)
 - **Chants & entrance:** [Chants audio files](Chants-Audio) · [MP3 compatibility (Fix Chant Audio)](MP3-Compatibility) · [Random goal songs & anthems](Random-Goal-Songs) · [Team Entrance](Team-Entrance) · [Tournament / round entrance](Tournament-Round-Entrance)
 - **Kits:** [Overview](Kits) · [Team: Team Kits](Kit-Team) · [Custom Simple: Kit Sets & hotkeys](Kit-Sets) · [Custom Advanced: Kit Mixer packages](Kit-Mixer)
 - **Ball, referee, wipe & adboard:** [Ball](Ball) · [Referee](Referee) · [Wipe](Wipe) · [Adboard](Adboard) · [Shared rules (ids, backups)](Match-Asset-Packs)
-- **Tools & gameplay:** [Dashboard modules](Dashboard-Modules) · [Assets Extractor](Assets-Extractor) · [Settings export & import](Settings-Export-Import) · [Custom controls](Controls) · [Gamepads bridge](Gamepads) · [Custom substitutions](Substitutions) · [Discord: own Client ID](Discord)
+- **Tools & gameplay:** [Dashboard modules](Dashboard-Modules) · [Assets Extractor](Assets-Extractor) · [Settings export & import](Settings-Export-Import) · [Custom controls](Controls) · [Gamepads bridge](Gamepads) · [Custom substitutions](Substitutions) · [Plugins tab](Plugins) · [Discord: own Client ID](Discord)
 - **Project:** [Contributing](Contributing) · [For developers](Developers)
 
 ## Project Status
